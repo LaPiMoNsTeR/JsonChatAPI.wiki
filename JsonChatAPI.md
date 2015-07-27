@@ -1,4 +1,3 @@
-# JsonChatAPI
 JsonChatAPI is used for ease utilization of IChatBaseComponent. With this API, you can create a message in action bar or a clickable message.
 
 ## Tutorial
@@ -32,7 +31,7 @@ To make table.
 
 
 exemple : 
-`msg.text("welcome", JsonColor.YELLOW, new JsonFomat[] {JsonFormat.BOLD, JsonFormat.<</code>>ITALIC});`
+`msg.text("welcome", JsonColor.YELLOW, new JsonFomat[] {JsonFormat.BOLD, JsonFormat.ITALIC});`
 
 
 
