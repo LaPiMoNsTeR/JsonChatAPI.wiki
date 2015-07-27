@@ -31,42 +31,42 @@ exemple : <br/>
 
 You have lot of format :<br/>
 > OBFUSCATED , BOLD , STRIKETHROUGH , UNDERLINE , ITALIC
-
+<br/>
 <br/>
 <br/>
 
 After, to use extra text ( just work with CHAT and SYSTEM_MESSAGE position ) , you need use this :<br/>
 ` JsonExtra extra = new JsonExtra(same parameters as text); `
-<br/>
+<br/><br/>
 
 To add hover event (mouse hover), use this :<br/>
 ` extra.hover(JsonHoverEventType type, String value); `
-<br/>
+<br/><br/>
 
 You have 1 JsonHoverEventType :
 * SHOW_TEXT    // Will show ' value ' when mouse hover text in extra.
-<br/>
+<br/><br/>
 
 To add click event (mouse click), use this :<br/>
 ` extra.click(JsonClickEventType type, String value); `
-<br/>
+<br/><br/>
 
 You have 3 JsonClickEventType  :
 * SUGGEST_COMMAND    // Will print ' value ' in text entry bar
 * RUN_COMMAND    // Will execute ' value '
 * OPEN_URL    // Will open url ( value )
-<br/>
+<br/><br/>
 
 After, to add JsonExtra in your JsonMessage, use this :<br/>
 `msg.extra(extra.work());`
-<br/>
+<br/><br/>
 
 To send JsonMessage to player , use this :<br/>
 ` msg.send(Player p); `
-<br/>
+<br/><br/>
 
 To send JsonMessage to all players, use this :<br/>
 ` msg.sendToAll(); `
-
+<br/><br/><br/>
 
 ### Make good use
