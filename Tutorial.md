@@ -6,7 +6,7 @@ You have 3 positions :
 * SYSTEM_MESSAGE (clickable message)
 * ACTION_BAR (action bar message)
 
-<br/><br/>
+<br/>
 To add text, you need use this fonction :<br/>
 ` msg.text(String message); `
 <br/><br/>
@@ -16,7 +16,7 @@ To add text and color, you need use this fonction :<br/>
 You have lot of color :<br/>
 > BLACK , DARK_BLUE , DARK_GREEN , DARK_AQUA , DARK_RED , DARK_PURPLE , GOLD , GRAY , DARK_GRAY , BLUE , GREEN , AQUA , RED , LIGHT_PURPLE , YELLOW , WHITE
 
-<br/><br/>
+<br/>
 To add text, color and format; you need use this fonction :<br/>
 `msg.text(String message, JsonColor color, JsonFormat format);`<br/>
 or<br/>
