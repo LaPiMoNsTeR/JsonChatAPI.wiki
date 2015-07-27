@@ -1,6 +1,3 @@
-JsonChatAPI is used for ease utilization of IChatBaseComponent. With this API, you can create a message in action bar or a clickable message.
-
-## Tutorial
 The principal construction is :
 ` JsonMessage msg = new JsonMessage(JsonPosition position); `
 
