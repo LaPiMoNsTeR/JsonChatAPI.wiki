@@ -1,5 +1,5 @@
-Le constructeur principal est :
-JsonMessage msg = new JsonMessage(JsonPosition position); 
+Le constructeur principal est :<br/>
+` JsonMessage msg = new JsonMessage(JsonPosition position); `
 <br/><br/>
 Vous avez 3 positions :
 * CHAT (message cliquable)
