@@ -1,37 +1,37 @@
 The principal construction is :<br/>
 ` JsonMessage msg = new JsonMessage(JsonPosition position); `
-
+<br/>
 You have 3 positions :
 * CHAT (clickable message)
 * SYSTEM_MESSAGE (clickable message)
 * ACTION_BAR (action bar message)
 
+<br/>
 To add text, you need use this fonction :<br/>
 ` msg.text(String message); `
-
+<br/>
 To add text and color, you need use this fonction :<br/>
 ` msg.text(String message, JsonColor color); `
-
+<br/>
 You have lot of color :<br/>
 > BLACK , DARK_BLUE , DARK_GREEN , DARK_AQUA , DARK_RED , DARK_PURPLE , GOLD , GRAY , DARK_GRAY , BLUE , GREEN , AQUA , RED , LIGHT_PURPLE , YELLOW , WHITE
 
-
+<br/>
 To add text, color and format; you need use this fonction :<br/>
 `msg.text(String message, JsonColor color, JsonFormat format);`<br/>
 or<br/>
 `msg.text(String message, JsonColor color, JsonFormat[] formats);`<br/>
 To make table.
-
+<br/><br/>
 
 exemple : <br/>
 `msg.text("welcome", JsonColor.YELLOW, new JsonFomat[] {JsonFormat.BOLD, JsonFormat.ITALIC});`
 
 
 
-
 You have lot of format :<br/>
 > OBFUSCATED , BOLD , STRIKETHROUGH , UNDERLINE , ITALIC
-<br/>
+
 <br/>
 <br/>
 
