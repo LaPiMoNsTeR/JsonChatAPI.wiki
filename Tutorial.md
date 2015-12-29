@@ -1,3 +1,4 @@
+### JsonMessage
 The principal construction is :<br/>
 ` JsonMessage msg = new JsonMessage(JsonPosition position); `
 <br/><br/>
@@ -35,11 +36,11 @@ You have lot of format :<br/>
 <br/>
 <br/>
 
-After, to use extra text ( just work with CHAT and SYSTEM_MESSAGE position ) , you need use this :<br/>
+After, to use extra text ( just work with CHAT and SYSTEM_MESSAGE position ) , you need use :<br/>
 ` JsonExtra extra = new JsonExtra(same parameters as text); `
 <br/><br/>
 
-To add hover event (mouse hover), use this :<br/>
+To add hover event (mouse hover), use :<br/>
 ` extra.hover(JsonHoverEventType type, String value); `
 <br/><br/>
 
@@ -47,26 +48,37 @@ You have 1 JsonHoverEventType :
 * SHOW_TEXT    // Will show ' value ' when mouse hover text in extra.
 <br/><br/>
 
-To add click event (mouse click), use this :<br/>
+To add click event (mouse click), use :<br/>
 ` extra.click(JsonClickEventType type, String value); `
 <br/><br/>
 
-You have 3 JsonClickEventType  :
+You have 3 JsonClickEventType :
 * SUGGEST_COMMAND    // Will print ' value ' in text entry bar
 * RUN_COMMAND    // Will execute ' value '
 * OPEN_URL    // Will open url ( value )
 <br/><br/>
 
-After, to add JsonExtra in your JsonMessage, use this :<br/>
+After, to add JsonExtra in your JsonMessage, use :<br/>
 `msg.extra(extra.work());`
 <br/><br/>
 
-To send JsonMessage to player , use this :<br/>
+To send JsonMessage to player , use :<br/>
 ` msg.send(Player p); `
 <br/><br/>
 
-To send JsonMessage to all players, use this :<br/>
+To send JsonMessage to all players, use :<br/>
 ` msg.sendToAll(); `
 <br/><br/><br/>
 
-### Make good use
+### JsonTitle
+The principal construction is :<br/>
+` JsonTitle title = new JsonTitle(String title); `<br/>
+and<br/>
+` JsonTitle title = new JsonTitle(String title, String subtitle); `<br/>
+<br/><br/>
+To send JsonTitle to player , use :<br/>
+` title.send(Player p); `
+<br/><br/>
+
+To send JsonTitle to all players, use :<br/>
+` title.sendToAll(); `
