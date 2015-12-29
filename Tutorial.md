@@ -1,5 +1,5 @@
 ### JsonMessage
-The principal construction is :<br/>
+The principal constructor is :<br/>
 ` JsonMessage msg = new JsonMessage(JsonPosition position); `
 <br/><br/>
 You have 3 positions :
@@ -71,7 +71,7 @@ To send JsonMessage to all players, use :<br/>
 <br/><br/><br/>
 
 ### JsonTitle
-Principal constructions are :<br/>
+Principal constructors are :<br/>
 ` JsonTitle title = new JsonTitle(String title); `<br/>
 and<br/>
 ` JsonTitle title = new JsonTitle(String title, String subtitle); `<br/>
