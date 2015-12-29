@@ -1,5 +1,5 @@
-Welcome to the JsonChatAPI wiki!
+Welcome to the JsonChatAPI wiki!<br/>
 JsonChatAPI is used for ease utilization of IChatBaseComponent. 
 
-what can we do with this API ?
+what can we do with this API ?<br/>
 With this API, you can create a message in action bar or a clickable message.
