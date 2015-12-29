@@ -67,5 +67,15 @@ Pour envoyer le JsonMessage à tous les joueurs , utilisez  :<br/>
 ` msg.sendToAll(); `
 <br/><br/><br/>
 
+### JsonTitle
+Les constructeurs principaux sont :<br/>
+` JsonTitle title = new JsonTitle(String title); `<br/>
+et<br/>
+` JsonTitle title = new JsonTitle(String title, String subtitle); `<br/>
+<br/><br/>
+Pour envoyer le JsonTitle à un joueur :<br/>
+` title.send(Player p); `
+<br/><br/>
 
-Faite en bonne usage 
+Pour envoyer le JsonTitle à tout les joueurs :<br/>
+` title.sendToAll(); `
