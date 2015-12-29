@@ -71,7 +71,7 @@ To send JsonMessage to all players, use :<br/>
 <br/><br/><br/>
 
 ### JsonTitle
-The principal construction is :<br/>
+Principal constructions are :<br/>
 ` JsonTitle title = new JsonTitle(String title); `<br/>
 and<br/>
 ` JsonTitle title = new JsonTitle(String title, String subtitle); `<br/>
